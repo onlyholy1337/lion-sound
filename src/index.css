@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #030304;
+    --surface: #0b0b0d;
+    --hairline: rgba(255, 255, 255, 0.08);
+    --accent: #e5a924;
+    --accent-hover: #f0ba3e;
+    --accent-ink: #08080a;
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: #030304;
+    color: #ffffff;
+    font-family: 'Onest', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: #030304;
+    color: #ffffff;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-ink);
+  }
+}
+
+.font-display {
+  font-family: 'Sofia Sans Extra Condensed', 'Arial Narrow', Impact, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.86;
+  letter-spacing: -0.01em;
+}
+
+.font-brand {
+  font-family: 'Unbounded', 'Onest', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.editorial-section-title {
+  font-family: 'Sofia Sans Extra Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.86;
+  letter-spacing: -0.015em;
+  color: #e6e7ea;
+  font-size: clamp(3.8rem, 11vw, 10rem);
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.15);
+  }
+}
+
+.live-dot-pulse {
+  animation: subtlePulse 2.4s ease-in-out infinite;
+}
