@@ -32,7 +32,10 @@ export default function Header({ onOpenBooking }: HeaderProps) {
             <span className="font-display block text-[22px] tracking-tight text-white sm:text-[26px]">
               LION SOUND
             </span>
-            <span className="block text-[9px] font-medium uppercase tracking-[0.12em] text-[#9FA3AC] sm:text-[10px] sm:tracking-[0.14em]">
+            <span className="block text-[9px] font-medium uppercase tracking-[0.12em] text-[#9FA3AC] sm:hidden">
+              Саратов · Автозвук
+            </span>
+            <span className="hidden text-[10px] font-medium uppercase tracking-[0.14em] text-[#9FA3AC] sm:block">
               Саратов · 12-й Новоузенский, 13
             </span>
           </div>
